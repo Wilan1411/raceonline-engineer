@@ -30,4 +30,4 @@ Found something that's off, or missing something? Go to [raceonline.nl/downloads
 
 ## Good to know
 
-This is a hobby project. It isn't made or approved by Studio 397, Motorsport Games or the organisers of the 24 Hours of Le Mans. You use it at your own risk. The licenses of the parts made by others are in `LICENSES.txt`.
+This is a hobby project. It isn't made or approved by Studio 397, Motorsport Games or the organisers of the 24 Hours of Le Mans. You use it at your own risk. The voices you hear are computer voices. The licenses of the parts made by others are in `LICENSES.txt`.

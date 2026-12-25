@@ -1,0 +1,51 @@
+PARTS MADE BY OTHERS
+
+This program is a hobby project by RaceOnline.nl. It contains the parts below,
+each under its own licence. The full licence texts of the Python packages are in
+runtime\python\Lib\site-packages, in the folders ending in .dist-info.
+
+
+SPEECH MODELS (folder "models")
+
+Parakeet TDT 0.6B v3, speech recognition. By NVIDIA. CC BY 4.0.
+  https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+  https://creativecommons.org/licenses/by/4.0/
+  Changed: converted to ONNX and int8 by the sherpa-onnx project.
+
+Kokoro 82M v1.0, English voices. By hexgrad. Apache License 2.0.
+  https://huggingface.co/hexgrad/Kokoro-82M
+  Changed: converted for sherpa-onnx. We added racing words to the dictionary.
+
+Supertonic 3, Dutch and English voices. By Supertone Inc.
+  The sample code is MIT, the model is under the BigScience Open RAIL-M License.
+  https://huggingface.co/Supertone/supertonic-3
+  The full text is in OPENRAIL-M.txt. Changed: converted to int8 for sherpa-onnx.
+  That licence has use restrictions (Attachment A). They apply to you too when
+  you use or pass on these voices. In short, don't use them to break the law, to
+  harm or mislead people, to imitate someone without their consent, to harass or
+  discriminate, or for medical, legal or law enforcement decisions.
+  The text in OPENRAIL-M.txt is the one that counts.
+
+
+SOFTWARE (folder "runtime")
+
+Python 3.13                      PSF License
+sherpa-onnx, ONNX Runtime        Apache License 2.0, MIT
+anthropic, opentelemetry-api     Apache License 2.0
+numpy                            BSD-3-Clause and others
+pygame-ce                        LGPL 2.1, https://github.com/pygame-community/pygame-ce
+sounddevice, PortAudio           MIT
+httpx2, httpcore2, idna,
+  pycparser                      BSD-3-Clause
+comtypes, cffi, pydantic, anyio,
+  jiter, h11, winrt, truststore
+  and other small packages       MIT
+
+
+FONTS
+
+Saira, by Omnibus-Type. SIL Open Font License 1.1.
+  See engineer\letters\LICENTIE.txt.
+
+
+Le Mans Ultimate and all car and brand names belong to their owners.
