@@ -1,16 +1,18 @@
-# RaceOnline Race Engineer
+# RO Engineer
 
-A free race engineer for Le Mans Ultimate. Hold a button on your wheel, ask your question, and hear the answer over the radio. It runs on your own PC, in English and Dutch.
+RO Engineer is RaceOnline.nl's free race engineer for Le Mans Ultimate. Hold a button on your wheel, ask your question, and hear the answer over the radio. It runs on your own PC, in English and Dutch.
 
 **This is a beta.** It works for us, but it hasn't been tried on many PCs yet. That's why we're sharing it: you use it for free, and you help us by telling us what works and what doesn't.
 
 ## What it does
 
 - Answers questions about fuel, tires, gaps, lap times and weather while you drive
+- Talks to you over the radio at fixed moments in the race. You choose how much
+- Works out plan A and plan B for your pit stop, and plan C for rain
 - Has a spotter that calls out cars next to you
 - Shows a dashboard, a race screen for a second monitor, and gauges in VR
 - Compares your laps with your own best run, and writes a race report
-- Can fill in your pit menu before a stop. That's off by default, new, and tested very little
+- Can fill in your pit menu before a stop. That's off by default, new, and tested very little. Online has its own switch, also off
 
 ## Getting started
 
